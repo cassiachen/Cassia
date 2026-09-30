@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Components — Swiss grid design system</title>
+<meta name="description" content="Every block available on this site: cards, marks, patterns, image display, data, lists and tables.">
+<meta name="theme-color" content="#ffffff">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffffff'/><rect x='8' y='8' width='16' height='16' fill='%23e2231a'/></svg>">
+
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="grid-overlay" aria-hidden="true"><div class="container"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+
+<header class="site-head">
+  <div class="container grid">
+    <a class="brand" href="index.html">Cassia Chen</a>
+    <nav class="nav">
+      <a href="index.html#cases">Cases</a>
+      <a href="index.html#writing">Writing</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="rule"></div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="container grid">
+    <span class="square" aria-hidden="true"></span>
+    <h1 class="display">Components</h1>
+    <p class="lede">Every block this site can build. When you add a section, copy one from here instead of inventing a new style.</p>
+  </div>
+</section>
+
+<!-- ============ 01 · 排版 ============ -->
+<section class="section" id="type">
+  <div class="container grid section-head">
+    <p class="eyebrow">01 / Type</p>
+    <h2>Type scale</h2>
+    <p class="count">Four levels</p>
+  </div>
+
+  <div class="container grid">
+    <div style="grid-column:1 / -1; border-top:1px solid #111; padding:24px 0;">
+      <p style="margin:0; font-size:clamp(2.75rem,8.2vw,6.25rem); font-weight:500; letter-spacing:-.02em; line-height:1.02;">Display · hero headline</p>
+    </div>
+    <div style="grid-column:1 / -1; border-top:1px solid #e4e4e4; padding:24px 0;">
+      <p style="margin:0; font-size:28px; font-weight:500; letter-spacing:-.01em;">H2 · section title 28 / 500</p>
+    </div>
+    <div style="grid-column:1 / -1; border-top:1px solid #e4e4e4; padding:24px 0;">
+      <p style="margin:0; font-size:20px; font-weight:500; letter-spacing:-.01em;">H3 · card and list title 20 / 500</p>
+    </div>
+    <div style="grid-column:1 / -1; border-top:1px solid #e4e4e4; padding:24px 0;">
+      <p style="margin:0; font-size:15px;">Body 15 / 400, line-height 1.7, max 62ch. Chinese needs slightly looser leading — do not copy English metrics.</p>
+    </div>
+    <div style="grid-column:1 / -1; border-top:1px solid #e4e4e4; padding:24px 0;">
+      <p style="margin:0;" class="eyebrow">Eyebrow · 11 / 500 / tracking .12em / uppercase</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 · 颜色 ============ -->
+<section class="section" id="color">
+  <div class="container grid section-head">
+    <p class="eyebrow">02 / Color</p>
+    <h2>Palette</h2>
+    <p class="count">Six values</p>
+  </div>
+
+  <div class="container grid" style="row-gap:24px;">
+    <div style="grid-column:span 2;">
+      <div style="height:72px; background:#111111;"></div>
+      <p class="eyebrow" style="margin-top:8px;">Ink #111</p>
+    </div>
+    <div style="grid-column:span 2;">
+      <div style="height:72px; background:#4a4a4a;"></div>
+      <p class="eyebrow" style="margin-top:8px;">#4a4a4a</p>
+    </div>
+    <div style="grid-column:span 2;">
+      <div style="height:72px; background:#8a8a8a;"></div>
+      <p class="eyebrow" style="margin-top:8px;">#8a8a8a</p>
+    </div>
+    <div style="grid-column:span 2;">
+      <div style="height:72px; background:#c9c9c9;"></div>
+      <p class="eyebrow" style="margin-top:8px;">#c9c9c9</p>
+    </div>
+    <div style="grid-column:span 2;">
+      <div style="height:72px; background:#e4e4e4;"></div>
+      <p class="eyebrow" style="margin-top:8px;">Rule #e4e4e4</p>
+    </div>
+    <div style="grid-column:span 2;">
+      <div style="height:72px; background:#e2231a;"></div>
+      <p class="eyebrow" style="margin-top:8px;">Accent #e2231a</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 · 标记与图案 ============ -->
+<section class="section" id="marks">
+  <div class="container grid section-head">
+    <p class="eyebrow">03 / Marks</p>
+    <h2>Decorative marks and patterns</h2>
+    <p class="count">Two sets</p>
+  </div>
+
+  <div class="container grid">
+    <div class="marks" style="grid-column:1 / -1; margin-top:48px;">
+      <span class="mark square" aria-hidden="true"></span>
+      <span class="mark square-o" aria-hidden="true"></span>
+      <span class="mark ring" aria-hidden="true"></span>
+      <span class="mark bar" aria-hidden="true"></span>
+      <span class="mark line" aria-hidden="true"></span>
+      <span class="mark line accent" aria-hidden="true"></span>
+      <span class="mark cross" aria-hidden="true"></span>
+      <span class="mark arrow" aria-hidden="true">↗</span>
+    </div>
+
+    <div style="grid-column:1 / -1; border-top:1px solid #e4e4e4; margin-top:24px; padding-top:8px;">
+      <p class="eyebrow">Square / outlined square / ring / solid / long line / short line (red) / cross / arrow</p>
+    </div>
+  </div>
+
+  <div class="container grid" style="margin-top:48px; row-gap:24px;">
+    <div class="pattern stripes"><span style="position:absolute; left:8px; bottom:6px; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#8a8a8a;">Stripes</span></div>
+    <div class="pattern mesh"><span style="position:absolute; left:8px; bottom:6px; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#8a8a8a;">Mesh 12px</span></div>
+    <div class="pattern dots"><span style="position:absolute; left:8px; bottom:6px; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#8a8a8a;">Dots 8px</span></div>
+    <div class="pattern split"><span style="position:absolute; left:8px; bottom:6px; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#8a8a8a;">Split</span></div>
+    <div class="pattern solid"><span style="position:absolute; left:8px; bottom:6px; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#fff;">Solid</span></div>
+  </div>
+</section>
+
+<!-- ============ 04 · 标签 · 按钮 · 状态 ============ -->
+<section class="section" id="controls">
+  <div class="container grid section-head">
+    <p class="eyebrow">04 / Controls</p>
+    <h2>Tags · buttons · status</h2>
+    <p class="count">Three groups</p>
+  </div>
+
+  <div class="container grid" style="margin-top:48px; row-gap:48px;">
+    <div style="grid-column:1 / -1;">
+      <div class="tags">
+        <span class="tag">Default</span>
+        <span class="tag solid">Solid</span>
+        <span class="tag accent">Accent</span>
+        <span class="tag">Figma</span>
+        <span class="tag">React</span>
+        <span class="tag">2026</span>
+      </div>
+    </div>
+
+    <div style="grid-column:1 / -1; display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
+      <a class="btn" href="#">Primary</a>
+      <a class="btn ghost" href="#">Secondary</a>
+      <a class="btn accent" href="#">Accent <span class="mark arrow">↗</span></a>
+      <span class="status"><i></i> Open to work</span>
+      <span class="status"><i class="off"></i> Fully booked</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 · 卡片 ============ -->
+<section class="section" id="cards">
+  <div class="container grid section-head">
+    <p class="eyebrow">05 / Cards</p>
+    <h2>Cards</h2>
+    <p class="count">Four kinds</p>
+  </div>
+
+  <div class="container grid cards">
+    <a class="card" href="case-fespa.html">
+      <div class="card-top">
+        <p class="eyebrow">Capability</p>
+        <span class="num">01</span>
+      </div>
+      <h3>Market development</h3>
+      <p>Finding and qualifying the right partners before a single email goes out.</p>
+      <div class="card-foot">
+        <p class="eyebrow">Read more</p>
+        <span class="mark arrow">↗</span>
+      </div>
+    </a>
+
+    <a class="card fill" href="case-crm.html">
+      <div class="card-top">
+        <p class="eyebrow">Capability</p>
+        <span class="num">02</span>
+      </div>
+      <h3>Systems</h3>
+      <p>Building the tracking that keeps a pipeline moving when memory fails.</p>
+      <div class="card-foot">
+        <p class="eyebrow">Read more</p>
+        <span class="mark arrow">↗</span>
+      </div>
+    </a>
+
+    <a class="card invert" href="case-distributor.html">
+      <div class="card-top">
+        <p class="eyebrow">Capability</p>
+        <span class="num">03</span>
+      </div>
+      <h3>Channel</h3>
+      <p>Turning a signed distributor into a channel that keeps selling.</p>
+      <div class="card-foot">
+        <p class="eyebrow">Read more</p>
+        <span class="mark arrow">↗</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="container grid cards">
+    <div class="card half">
+      <div class="card-top">
+        <p class="eyebrow">Half width · 6 cols</p>
+        <span class="num">A</span>
+      </div>
+      <h3>For longer copy</h3>
+      <p>Half-width cards hold roughly twice the text of a three-up card — good for a short paragraph or a list.</p>
+      <div class="card-foot">
+        <p class="eyebrow">No link</p>
+      </div>
+    </div>
+
+    <div class="card half fill">
+      <div class="card-top">
+        <p class="eyebrow">Half width · 6 cols</p>
+        <span class="num">B</span>
+      </div>
+      <h3>Filled card</h3>
+      <p>Grey fill makes this one outweigh the white card beside it. Never use more than two fills in a row.</p>
+      <div class="card-foot">
+        <div class="tags">
+          <span class="tag">Figma</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 · 图片 ============ -->
+<section class="section" id="images">
+  <div class="container grid section-head">
+    <p class="eyebrow">06 / Images</p>
+    <h2>Image display</h2>
+    <p class="count">Five kinds</p>
+  </div>
+
+  <div class="container grid figure">
+    <a class="fig-link" href="#" style="grid-column:1 / -1;">
+      <div class="box">Image 01 · 16:9 · single</div>
+    </a>
+    <p class="cap">Single image across all 12 columns at 16:9. Hover reveals the view marker.</p>
+  </div>
+
+  <div class="container grid fig-grid">
+    <a class="fig-link" href="#" style="grid-column:span 6;"><div class="box">Image 02 · 3:2</div></a>
+    <a class="fig-link" href="#" style="grid-column:span 6;"><div class="box">Image 03 · 3:2</div></a>
+    <p class="cap">Two-up, six columns each. Both must be the same size.</p>
+  </div>
+
+  <div class="container grid fig-grid">
+    <a class="fig-link" href="#" style="grid-column:span 8;"><div class="box w8">Image 04 · 16:9 · lead</div></a>
+    <a class="fig-link" href="#" style="grid-column:span 4;"><div class="box">Image 05 · 4:3</div></a>
+    <a class="fig-link" href="#" style="grid-column:span 4;"><div class="box">Image 06 · 4:3</div></a>
+    <a class="fig-link" href="#" style="grid-column:span 4;"><div class="box">Image 07 · 4:3</div></a>
+    <a class="fig-link" href="#" style="grid-column:span 4;"><div class="box">Image 08 · 4:3</div></a>
+    <p class="cap">Gallery: 8 + 4 first, then four equal ones. Every row must add up to 12.</p>
+  </div>
+
+  <div class="container grid media-row">
+    <a class="fig-link" href="#"><div class="box">Image 09 · 4:3 · image left, text right</div></a>
+    <div class="text">
+      <p class="eyebrow">Side caption</p>
+      <p>Image spans columns 1–7, text 9–12, one column of air between them. The text baseline sits on the image bottom, the most common Swiss asymmetry.</p>
+    </div>
+  </div>
+</section>
+
+<div class="bleed">
+  <a class="fig-link" href="#">
+    <div class="box">Image 10 · 21:9 · full bleed</div>
+  </a>
+  <p class="cap">Bleed breaks the content width on purpose — the only place content is allowed to. The caption still aligns to the 1200px frame.</p>
+</div>
+
+<!-- ============ 07 · 数据 ============ -->
+<section class="section" id="data">
+  <div class="container grid section-head">
+    <p class="eyebrow">07 / Data</p>
+    <h2>Numbers and ratios</h2>
+    <p class="count">Two groups</p>
+  </div>
+
+  <div class="container grid stats">
+    <div class="stat"><b>6</b><span>Projects shipped</span></div>
+    <div class="stat"><b>4</b><span>Years in practice</span></div>
+    <div class="stat"><b>12</b><span>Design system parts</span></div>
+    <div class="stat"><b>98%</b><span>Lighthouse accessibility</span></div>
+  </div>
+
+  <div class="container grid bars">
+    <div class="bar">
+      <div class="bar-head"><span>Interface design</span><em>95</em></div>
+      <div class="track"><div class="fill" style="width:95%;"></div></div>
+    </div>
+    <div class="bar accent">
+      <div class="bar-head"><span>Front-end</span><em>88</em></div>
+      <div class="track"><div class="fill" style="width:88%;"></div></div>
+    </div>
+    <div class="bar">
+      <div class="bar-head"><span>Research</span><em>70</em></div>
+      <div class="track"><div class="fill" style="width:70%;"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 · 列表与表格 ============ -->
+<section class="section" id="lists">
+  <div class="container grid section-head">
+    <p class="eyebrow">08 / Lists</p>
+    <h2>Index rows · timeline · table · accordion</h2>
+    <p class="count">Four kinds</p>
+  </div>
+
+  <div class="container grid rows">
+    <a class="row" href="case-fespa.html">
+      <span class="num">01</span>
+      <span class="t">FESPA Barcelona 2026</span>
+      <span class="m">2026 · Trade show</span>
+      <span class="mark arrow">↗</span>
+    </a>
+    <a class="row" href="case-crm.html">
+      <span class="num">02</span>
+      <span class="t">CRM System Development</span>
+      <span class="m">2025 · Systems</span>
+      <span class="mark arrow">↗</span>
+    </a>
+    <a class="row" href="case-distributor.html">
+      <span class="num">03</span>
+      <span class="t">European Distributor Development</span>
+      <span class="m">2026 · Channel</span>
+      <span class="mark arrow">↗</span>
+    </a>
+  </div>
+
+  <div class="container grid timeline" style="margin-top:96px;">
+    <div class="item">
+      <span class="year">2025 —</span>
+      <span class="what">Shenzhen Tiansheng Intelligent (Procolored), international sales representative</span>
+      <span class="where">Shenzhen</span>
+    </div>
+    <div class="item">
+      <span class="year">2022 — 26</span>
+      <span class="what">Nanning College of Technology, B.A. in Business English</span>
+      <span class="where">Nanning</span>
+    </div>
+  </div>
+
+  <div class="container grid">
+    <div class="table-wrap">
+      <table class="data">
+        <thead>
+          <tr><th>Project</th><th>Type</th><th>Role</th><th>Year</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>FESPA Barcelona</td><td>Trade show</td><td>Sales</td><td>2026</td></tr>
+          <tr><td>CRM system</td><td>Systems</td><td>Design &amp; build</td><td>2025</td></tr>
+          <tr><td>Distributor development</td><td>Channel</td><td>Prospecting</td><td>2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="container grid" style="margin-top:96px;">
+    <details class="item">
+      <summary>Can cards have rounded corners?</summary>
+      <p>Better not. The whole system builds its order from square corners and 1px rules; the moment a radius appears, elements start to look like separate objects instead of one grid. If you need to soften it, change the rule weight, not the corner.</p>
+    </details>
+    <details class="item">
+      <summary>Where is the accent colour allowed?</summary>
+      <p>Marks, tag outlines, hover text and underlines, section keylines, stat rules and ratio fills. Keep the total painted area near 1% — past that it stops being an accent.</p>
+    </details>
+    <details class="item">
+      <summary>How do I swap a placeholder for a real image?</summary>
+      <p>Replace the contents of the box with an img tag. The aspect-ratio on the box decides the crop and object-fit:cover fills it, so you do not need to resize anything.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 09 · 大号编号 ============ -->
+<section class="section" id="numbers">
+  <div class="container grid section-head">
+    <p class="eyebrow">09 / Numbers</p>
+    <h2>Oversized numerals</h2>
+    <p class="count">Decoration</p>
+  </div>
+
+  <div class="container grid" style="margin-top:48px;">
+    <div style="grid-column:span 4;"><p class="big-num">01</p></div>
+    <div style="grid-column:span 4;"><p class="big-num">02</p></div>
+    <div style="grid-column:span 4;"><p class="big-num accent">03</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container grid">
+    <div class="rule"></div>
+    <p class="copy">© 2026 Cassia Chen · Shenzhen</p>
+    <div class="links">
+      <a href="index.html">Back home</a>
+      <a href="https://github.com/cassiachen">GitHub</a>
+      <span class="hint">Press G for grid</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/i18n.js"></script>
+<script>
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'g' || e.key === 'G') {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    document.body.classList.toggle('show-grid');
+  }
+});
+</script>
+
+</body>
+</html>

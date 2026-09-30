@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found — Cassia Chen</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffffff'/><rect x='8' y='8' width='16' height='16' fill='%23e2231a'/></svg>">
+
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="grid-overlay" aria-hidden="true"><div class="container"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+
+<header class="site-head">
+  <div class="container grid">
+    <a class="brand" href="index.html">Cassia Chen</a>
+    <nav class="nav">
+      <a href="index.html#cases">Cases</a>
+      <a href="index.html#writing">Writing</a>
+      <a href="index.html#projects">Projects</a>
+    </nav>
+    <div class="rule"></div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container grid">
+    <span class="square" aria-hidden="true"></span>
+    <h1 class="display">404</h1>
+    <p class="lede">Nothing lives at this address. The link may be old, or the page may not exist yet.</p>
+
+    <div style="grid-column:1 / -1; margin-top:48px; display:flex; gap:16px; flex-wrap:wrap;">
+      <a class="btn accent" href="index.html">Back to home</a>
+      <a class="btn ghost" href="index.html#cases">See the cases</a>
+    </div>
+
+    <div class="rows" style="grid-column:1 / -1; margin-top:96px;">
+      <a class="row" href="index.html">
+        <span class="num">01</span><span class="t">Home</span><span class="m">Index</span><span class="mark arrow">↗</span>
+      </a>
+      <a class="row" href="index.html#cases">
+        <span class="num">02</span><span class="t">Cases</span><span class="m">Selected work</span><span class="mark arrow">↗</span>
+      </a>
+      <a class="row" href="index.html#writing">
+        <span class="num">03</span><span class="t">Writing</span><span class="m">Methods</span><span class="mark arrow">↗</span>
+      </a>
+      <a class="row" href="components.html">
+        <span class="num">04</span><span class="t">Components</span><span class="m">Style guide</span><span class="mark arrow">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="container grid">
+    <div class="rule"></div>
+    <p class="copy">© 2026 Cassia Chen · Shenzhen</p>
+    <div class="links">
+      <a href="mailto:cassiachen0413@gmail.com">cassiachen0413@gmail.com</a>
+      <span class="hint">Press G for grid</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/i18n.js"></script>
+<script>
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'g' || e.key === 'G') {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    document.body.classList.toggle('show-grid');
+  }
+});
+</script>
+
+</body>
+</html>
