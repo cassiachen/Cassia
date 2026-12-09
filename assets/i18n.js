@@ -19,9 +19,9 @@
 
     /* ---------- 首屏 ---------- */
     "I work in overseas sales.": "我做海外销售。",
-    "I also write, build tools and take photos.": "平时也写东西、做小工具、拍照。",
+    "I also write, build tools and take photos.": "平时也写点东西、做点小工具、拍拍照。",
     "Based in Shenzhen. I got into export sales before graduating and stayed for the part I like: finding the right partners and keeping a deal moving until it ships.":
-      "常驻深圳。毕业前就开始做外贸，留下来是因为喜欢这部分：找到对的合作方，把一单跟到货发出去。",
+      "人在深圳。还没毕业就入了外贸这行，一直做到现在，是因为喜欢中间这段：找到合得来的人，把一单跟到发货。",
     "Revenue": "销售额",
     "USD 300,000+": "30 万美元以上",
     "Shipments": "出货",
@@ -32,9 +32,9 @@
     /* ---------- 关于 ---------- */
     "About": "关于",
     "I'm Cassia, an overseas sales representative at a printing equipment company in Shenzhen. Most of my days go to European distributors: finding them, working out whether they fit, then keeping the conversation alive through samples, quotations and shipping dates.":
-      "我是 Cassia，深圳一家印刷设备公司的海外销售。大部分时间花在欧洲经销商身上：找人、判断合不合适，然后靠样品、报价和船期把对话一直续下去。",
+      "我是 Cassia，在深圳一家印刷设备公司做海外销售。一天大部分时间都花在欧洲经销商身上：找客户，看合不合得来，然后靠样品、报价、船期，一直把话聊下去。",
     "The rest of the time I write down how this job actually works, build small tools about time, and take photographs. This site is where all of it lands.":
-      "其余时间我把这行真实的做法写下来，做几个关于时间的小工具，也拍照。这个站就是把它们放在一起。",
+      "其余时间，我会把这行的门道写下来，做几个跟时间有关的小工具，也拍拍照。这些都放在这个网站上。",
     "Overview": "概览",
     "Business English": "商务英语",
     "CET-6 · Fluent": "CET-6 · 流利",
@@ -47,17 +47,17 @@
     "European distributors secured": "签约欧洲经销商",
 
     /* ---------- 案例 ---------- */
-    "Three things I actually did": "我实际做过的三件事",
+    "Three things I actually did": "我真正做过的三件事",
     "Represented Procolored at one of Europe's largest printing industry exhibitions.":
       "代表 Procolored 参加欧洲最大的印刷行业展会之一。",
     "May 2026 · Trade show": "2026 年 5 月 · 展会",
     "CRM System Development": "CRM 系统搭建",
     "Built an overseas customer workflow in Notion: lead tracking, quotation and follow-up.":
-      "用 Notion 搭起海外客户管理流程：线索追踪、报价与跟进。",
+      "用 Notion 搭了一套海外客户流程：追线索、报价、跟进。",
     "Oct 2025 · Systems": "2025 年 10 月 · 系统",
     "European Distributor Development": "欧洲经销商开发",
     "Secured cooperation with two European distributors, from first contact to sample orders.":
-      "从初次接触到样品单，签下两家欧洲经销商。",
+      "从第一次接触到样品单，谈成两家欧洲经销商。",
     "Feb – May 2026 · Channel": "2026 年 2–5 月 · 渠道",
     "← All cases": "← 全部案例",
     "Role": "角色",
@@ -80,27 +80,27 @@
     "The show runs three days. The follow-up runs thirty.":
       "展会开三天，跟进要做三十天。",
     "Every lead gets a next action date. Everything else is decoration.":
-      "每条线索都要写上下一步的日期，其余都是装饰。",
+      "每条线索都得写下下次联系的时间。别的都是摆设。",
     "Signing a distributor takes weeks. Keeping them selling takes new reasons every quarter.":
-      "签下一家经销商要几周。让他们持续卖货，每个季度都得给新理由。",
+      "签下一家经销商要几周，但要让他们一直卖，每个季度都得给点新理由。",
     "FESPA is one of Europe's largest printing industry exhibitions. Procolored went to reach distributors and resellers across Europe, and the target was qualified conversations we could follow up once the show closed.":
-      "FESPA 是欧洲最大的印刷行业展会之一。Procolored 参展是为了接触欧洲各地的经销商与代理商，目标是拿到展会结束后还能继续跟进的有效对话。",
+      "FESPA 是欧洲最大的印刷展会之一。Procolored 去参展，是想认识欧洲各地的经销商和代理商。真正要攒的，是展会后还能接着聊的那几个人。",
     "← Previous": "← 上一篇",
     "Next →": "下一篇 →",
 
     /* ---------- 写作 ---------- */
-    "Methods, written down": "写下来的方法",
-    "How to develop customers: a repeatable method": "如何开发客户：一套可复用的方法",
+    "Methods, written down": "把方法写下来",
+    "How to develop customers: a repeatable method": "怎么开发客户：一套能反复用的方法",
     "Method · Draft": "方法论 · 草稿",
-    "How to run market research": "如何做市场调研",
+    "How to run market research": "怎么做市场调研",
     "Research · Draft": "调研 · 草稿",
-    "How to build a distributor network": "如何搭建经销商网络",
+    "How to build a distributor network": "怎么搭起经销商网络",
     "Channel · Draft": "渠道 · 草稿",
     "← All writing": "← 全部文章",
-    "How to develop customers:": "如何开发客户：",
-    "a repeatable method": "一套可复用的方法",
+    "How to develop customers:": "怎么开发客户：",
+    "a repeatable method": "一套能反复用的方法",
     "Finding overseas customers works like a pipeline you can run every week. Here is the one I use.":
-      "开发海外客户就像一条每周都能跑的流水线。这是我用的那条。",
+      "开发海外客户，有点像一条每周都要跑的流水线。下面这条，就是我在用的。",
     "Most deals die between the second and fourth message.":
       "大部分单子死在第二条和第四条消息之间。",
     "Topic": "主题",
@@ -118,11 +118,11 @@
     /* ---------- 项目 ---------- */
     "Tools about time": "关于时间的工具",
     "Turns every purchase into the working hours it actually costs.":
-      "把每一笔消费换算成它真正需要的工作时间。",
+      "把每一笔消费，换算成你真正要付出多少小时。",
     "A personal planning page that breaks a day into a path you can actually walk.":
-      "一个时间规划页面，把一天拆成真正走得完的路径。",
+      "一个时间规划页，把一天拆成一条真走得完的路线。",
     "Work out your real hourly rate — and what a price tag means in hours.":
-      "算清你真实的时薪，以及一个价签等于多少小时的劳动。",
+      "算算你真实的时薪，再看看一个价签背后是多少个小时。",
     "Mini program": "小程序",
     "TimeValue · WeChat mini program": "TimeValue · 微信小程序",
     "Cassia · this website": "Cassia · 这个网站",
@@ -144,14 +144,14 @@
       "摄影作品。把图放进 assets/photos/，再把占位块换成 <img>。六张排两行，网格最稳。",
     "Video title TBD": "视频标题待补",
     "Platform · length": "平台 · 时长",
-    "What I am into lately": "最近在做什么",
+    "What I am into lately": "最近在看的、在听的",
     "On my desk": "在读",
     "On screen": "在看",
     "On repeat": "在听",
     "Manchester by the Sea": "《海边的曼彻斯特》",
     "Productize yourself": "把自己产品化",
     "Becoming yourself": "成为自己",
-    "On the way to becoming yourself, nobody can beat you.": "在成为自己这件事情上，没有人可以赢过你。",
+    "On the way to becoming yourself, nobody can beat you.": "在成为自己这条路上，没人能赢过你。",
 
     /* ---------- 联系 / 页脚 ---------- */
     "Say hello. I answer email.": "想聊就写信，我会回。",
